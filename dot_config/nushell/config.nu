@@ -22,7 +22,6 @@ use std/util "path add"
 path add ($env.GOBIN)
 path add ($env.HOMEBREW_PREFIX | path join "bin")
 path add ($env.HOMEBREW_PREFIX | path join "sbin")
-path add ($env.HOME | path join ".nimble/bin")
 
 #$env.MANPATH = ($env.MANPATH? | default [] | append '/home/linuxbrew/.linuxbrew/share/man' | uniq)
 #$env.INFOPATH = ($env.INFOPATH? | default [] | append '/home/linuxbrew/.linuxbrew/share/info' | uniq)
@@ -73,6 +72,13 @@ def --env y [...args] {
 
 def tstmp [] {
     date now | format date "%Y-%m-%dT%H:%M:%S"
+}
+
+def livepuml [file: path] {
+
+	let path = $file | path dirname 
+
+	watch . --glob=$"*.puml" | each {|e| plantuml $e.path }
 }
 
 mkdir ($nu.data-dir | path join "vendor/autoload")
