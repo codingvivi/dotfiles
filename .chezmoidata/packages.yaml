@@ -42,6 +42,7 @@ packages:
   - fish
   # ── editors ───────────────────────────────────────────────────────────────────
   - name: helix
+    bin: hx
     macos:
       install: include
   - emacs
