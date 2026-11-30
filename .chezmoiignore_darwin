@@ -79,6 +79,7 @@
 !.config/nushell/autoload/appearance.nu
 !.config/nushell/autoload/atuin.nu
 !.config/nushell/autoload/br.nu
+!.config/nushell/autoload/claudine.nu
 !.config/nushell/autoload/zoxide.nu
 !.config/nushell/config.nu
 !.config/nushell/env.nu
