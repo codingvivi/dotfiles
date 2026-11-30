@@ -1,5 +1,9 @@
 {{- $name := promptStringOnce . "name" "Full name" -}}
 {{- $email := promptStringOnce . "email" "Email address" -}}
+{{- if eq .chezmoi.os "linux" }}
+
+sourceDir = "/srv/code/chezmoi"
+{{- end }}
 
 [data]
 name = {{ $name | quote }}

@@ -85,8 +85,8 @@ packages:
 
   # ── launcher ──────────────────────────────────────────────────────────────────
   # - rofi
-  - bemenu 
-  - j4-dmenu-desktop
+  # - bemenu
+  # - j4-dmenu-desktop
 
   # ── file managers ─────────────────────────────────────────────────────────────
   - feh
@@ -157,10 +157,10 @@ packages:
   - awww
 
   # ── compositor ────────────────────────────────────────────────────────────────
-  - name: mangowc-git
+  - name: mangowm
     opensuse:
       install: exclusive
-      repo: "https://download.opensuse.org/repositories/home:darix:playground/openSUSE_Tumbleweed/home:darix:playground.repo"
+      repo: "https://download.opensuse.org/repositories/home:team-vrock:releases/openSUSE_Tumbleweed/home:team-vrock:releases.repo"
 
   # ── lock screen ───────────────────────────────────────────────────────────────
   - name: swaylock-effects
