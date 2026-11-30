@@ -2,7 +2,7 @@
 {{- $email := promptStringOnce . "email" "Email address" -}}
 {{- if eq .chezmoi.os "linux" }}
 
-sourceDir = "/srv/code/chezmoi"
+sourceDir = "/srv/Agent/code/chezmoi"
 {{- end }}
 
 [data]
