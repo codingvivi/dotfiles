@@ -131,6 +131,12 @@
 "OrgKeywordDone" = { fg = "base03", modifiers = ["bold"] }     
 "OrgKeywordKill" = { fg = "color_error", modifiers = ["bold"] } 
 
+# vvmd task keywords
+"keyword.todo.pending" = { fg = "color_add", modifiers = ["bold"] }   # TODO/IDEA
+"keyword.todo.active"  = { fg = "color_add", modifiers = ["bold"] }   # ACTIVE
+"keyword.todo.hold"    = { fg = "extra1", modifiers = ["bold"] }      # HOLD/WAIT
+"comment.todo.ended"   = { fg = "base03", modifiers = ["bold"] }      # DONE/KILL
+
 "OrgPriority"       = { fg = "base0A", modifiers = ["bold"] }
 "OrgPriorityCookie" = { fg = "base03" }
 

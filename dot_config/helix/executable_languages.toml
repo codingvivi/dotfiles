@@ -225,3 +225,24 @@ name = "d2"
 [[grammar]]
 name = "gotmpl"
 source = { git = "https://github.com/ngalaiko/tree-sitter-go-template", rev = "ca26229bafcd3f37698a2496c2a5efa2f07e86bc" }
+
+# vvmd: highlighting via injection from markdown (queries symlinked into
+# runtime/queries from the vvmd repo's editors/helix/)
+[[language]]
+name = "vvmd"
+scope = "source.vvmd"
+injection-regex = "^vvmd$"
+file-types = []
+grammar = "vvmd"
+
+[[language]]
+name = "vvmd-inline"
+scope = "source.vvmd-inline"
+injection-regex = "^vvmd-inline$"
+file-types = []
+grammar = "vvmd"
+
+# path is only used by `hx --grammar build`; the .so is compiled by hand
+[[grammar]]
+name = "vvmd"
+source = { path = "/srv/Agent/code/vvmd/tree-sitter-vvmd" }
