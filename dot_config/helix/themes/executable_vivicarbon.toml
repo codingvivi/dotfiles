@@ -50,12 +50,12 @@
 
 "special" = { fg = "base09" }
 
-"markup.heading.1" = { fg = "base0C" }
-"markup.heading.2" = { fg = "base0C" }
-"markup.heading.3" = { fg = "base0C" }
-"markup.heading.4" = { fg = "base0C" }
+"markup.heading.1" = { fg = "base0B" }   # blue   #33b1ff
+"markup.heading.2" = { fg = "base0C" }   # pink   #ff7eb6
+"markup.heading.3" = { fg = "extra1" }   # yellow #fde695
+"markup.heading.4" = { fg = "base0B" }
 "markup.heading.5" = { fg = "base0C" }
-"markup.heading.6" = { fg = "base0C" }
+"markup.heading.6" = { fg = "extra1" }
 
 "markup.list" = { fg = "base09"}
 
