@@ -5,6 +5,8 @@ README.md
 {{ if eq $id "darwin" -}}
 {{ include ".chezmoiignore_darwin" }}
 {{- else -}}
+Library
+ActivityWatchSync
 {{ range $name, $sys := .systems -}}
 {{ if has $id $sys.ids -}}
 {{ if hasKey $sys "ignore" -}}

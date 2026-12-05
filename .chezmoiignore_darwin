@@ -109,3 +109,9 @@
 !.local/bin/vledger
 !.local/bin/vvupdate
 !CLAUDE.md
+!ActivityWatchSync
+!Library
+!Library/Application Support
+!Library/Application Support/activitywatch
+!Library/Application Support/activitywatch/aw-sync
+!Library/Application Support/activitywatch/aw-sync/config.toml
