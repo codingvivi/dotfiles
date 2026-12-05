@@ -1,13 +1,17 @@
 {{- $name := promptStringOnce . "name" "Full name" -}}
 {{- $email := promptStringOnce . "email" "Email address" -}}
+{{- $agentRoot := "/srv/Agent" -}}
+{{- if eq .chezmoi.os "darwin" }}{{ $agentRoot = "/Users/Shared/Agent" }}{{ end }}
 {{- if eq .chezmoi.os "linux" }}
 
-sourceDir = "/srv/Agent/code/chezmoi"
+sourceDir = "{{ $agentRoot }}/code/chezmoi"
 {{- end }}
 
 [data]
 name = {{ $name | quote }}
 email = {{ $email | quote }}
+# Shared root the sandboxed claudine user can access (ACLs). Single source of truth.
+agentRoot = {{ $agentRoot | quote }}
 
 [interpreters.nu]
 command = "nu"

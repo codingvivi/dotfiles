@@ -9,10 +9,10 @@
 #   > claudine
 #   > claudine --continue
 def --wrapped claudine [...args] {
-    let paths = if $nu.os-info.name == 'macos' {
-        {root: '/Users/Shared/Agent', claude: '/Users/claudine/.local/bin/claude'}
-    } else {
-        {root: '/srv/code', claude: '/home/claudine/.local/bin/claude'}
+    # root comes from chezmoi data (agentRoot in .chezmoi.toml.tmpl) — don't hardcode it here
+    let paths = {
+        root: '{{ .agentRoot }}'
+        claude: '{{ if eq .chezmoi.os "darwin" }}/Users{{ else }}/home{{ end }}/claudine/.local/bin/claude'
     }
     if not ($env.PWD == $paths.root or ($env.PWD | str starts-with $"($paths.root)/")) {
         error make {msg: $"claudine only has access to ($paths.root), not ($env.PWD)"}

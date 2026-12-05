@@ -1,0 +1,14 @@
+[Unit]
+Description=ActivityWatch window/AFK watcher for wlroots (awatcher)
+PartOf=graphical-session.target
+After=graphical-session.target aw-server.service
+Requires=aw-server.service
+
+[Service]
+Environment=WAYLAND_DISPLAY=wayland-0
+ExecStart=%h/.local/bin/aw-awatcher
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=graphical-session.target

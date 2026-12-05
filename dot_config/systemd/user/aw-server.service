@@ -1,0 +1,11 @@
+[Unit]
+Description=ActivityWatch server (aw-server-rust)
+PartOf=graphical-session.target
+After=graphical-session.target
+
+[Service]
+ExecStart=%h/.local/opt/activitywatch/aw-server-rust/aw-server-rust
+Restart=on-failure
+
+[Install]
+WantedBy=graphical-session.target

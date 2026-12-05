@@ -1,0 +1,14 @@
+[Unit]
+Description=ActivityWatch sync via ~/.local/share/activitywatch/sync (shared by Syncthing)
+PartOf=graphical-session.target
+After=aw-server.service
+Requires=aw-server.service
+
+[Service]
+Environment=AW_SYNC_DIR=%h/.local/share/activitywatch/sync
+ExecStart=%h/.local/opt/activitywatch/aw-server-rust/aw-sync daemon
+Restart=on-failure
+RestartSec=30
+
+[Install]
+WantedBy=graphical-session.target
